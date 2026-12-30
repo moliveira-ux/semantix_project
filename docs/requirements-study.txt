@@ -1,0 +1,12 @@
+# Dependências diretas registradas no notebook Study (Python 3.14.6).
+# Não é uma substituição do pip freeze original.
+pandas==3.1.2
+numpy==2.6.0
+scipy==1.18.1
+scikit-learn==1.10.0
+matplotlib==3.11.2
+seaborn==0.13.2
+plotly==7.3.0
+jinja2==3.1.6
+jupyterlab==4.7.0
+ipykernel==7.4.0

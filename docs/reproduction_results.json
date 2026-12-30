@@ -1,0 +1,69 @@
+{
+  "source_sha256": "1867a776a83379df4219f227bb1effb967da12adb13732127c8c8d120434c29b",
+  "results": {
+    "EN": {
+      "inertia": 370.76614351350696,
+      "silhouette": 0.446192544665462,
+      "ari": 0.7994209859673324,
+      "nmi": 0.7899317532789121,
+      "pca_variance_pct": 88.0868224204992,
+      "best_k": 2,
+      "best_silhouette": 0.5308173701641075,
+      "clean_rows": 333,
+      "cluster_species": {
+        "Adelie": {
+          "0": 124,
+          "1": 0,
+          "2": 22
+        },
+        "Chinstrap": {
+          "0": 5,
+          "1": 0,
+          "2": 63
+        },
+        "Gentoo": {
+          "0": 0,
+          "1": 119,
+          "2": 0
+        }
+      }
+    },
+    "PTBR": {
+      "inertia": 370.76614351350696,
+      "silhouette": 0.446192544665462,
+      "ari": 0.7994209859673324,
+      "nmi": 0.7899317532789121,
+      "pca_variance_pct": 88.0868224204992,
+      "best_k": 2,
+      "best_silhouette": 0.5308173701641075,
+      "clean_rows": 333,
+      "cluster_species": {
+        "Adelie": {
+          "0": 124,
+          "1": 0,
+          "2": 22
+        },
+        "Chinstrap": {
+          "0": 5,
+          "1": 0,
+          "2": 63
+        },
+        "Gentoo": {
+          "0": 0,
+          "1": 119,
+          "2": 0
+        }
+      }
+    }
+  },
+  "verification_environment": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2",
+    "ipython": "9.19.1"
+  }
+}

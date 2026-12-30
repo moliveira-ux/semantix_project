@@ -1,0 +1,22 @@
+# Virtual environments
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.tmp
+# Study contains personal workstation output; keep it locally.
+notebooks/*_Study.ipynb
+# Academic upload materials and local backups
+delivery/
+*_backup_*
+requirements-local.txt
